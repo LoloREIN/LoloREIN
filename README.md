@@ -109,6 +109,27 @@ These interactive examples use synthetic data. Switch between AWS, Azure and Goo
 <img src="https://www.vectorlogo.zone/logos/wireshark/wireshark-icon.svg" height="38" alt="wireshark logo"/>
 </p>
 
+## GitHub trophies
+
+[![Seven personal milestones for repositories, commits, stars, pull requests, streaks, languages and years on GitHub](assets/trophies.svg)](scripts/trophies.py)
+
+<details>
+<summary>How I count these milestones</summary>
+
+Each filled bar marks a personal milestone. These are my own badges, refreshed daily from GitHub’s public API.
+
+| Badge | Metric | Milestones |
+| --- | --- | --- |
+| Explorer | Public repositories I own, excluding forks | 1 · 5 · 10 · 25 · 50 |
+| Builder | Commit contributions in the past year | 1 · 50 · 200 · 500 · 1,000 |
+| Stargazer | Stars on those repositories | 1 · 5 · 20 · 50 · 100 |
+| Collaborator | Pull requests opened in the past year | 1 · 10 · 30 · 75 · 150 |
+| Consistency | Longest streak in the past year, including any anonymized contributions on my public calendar | 1 · 3 · 7 · 14 · 30 days |
+| Polyglot | Languages GitHub detects across those repositories | 1 · 3 · 6 · 10 · 20 |
+| Pioneer | Full years since joining GitHub | 1 · 2 · 3 · 5 · 10 |
+
+</details>
+
 ## GitHub activity
 
 <p align="center">
@@ -117,14 +138,6 @@ These interactive examples use synthetic data. Switch between AWS, Azure and Goo
   <img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LoloREIN&theme=dracula" alt="Contribution history" />
 </p>
 
-![Contribution snake](https://raw.githubusercontent.com/LoloREIN/LoloREIN/output/github-contribution-grid-snake-dark.svg)
-
 ## Off the clock
 
 Away from the keyboard, I keep a [travel notebook](https://lolorein.com/en/adventures).
-
-<p align="center">
-  <a href="https://open.spotify.com/user/xlhdf5spvmwchk3h0pq3yimwm"><img width="420" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHk0eXYxeGVwMzU5Y3R1ZWxqcHBzMWVwY2EzejJ4anF0d3ozZ2dtbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pVGsAWjzvXcZW4ZBTE/giphy.gif" alt="Find me on Spotify" /></a>
-</p>
-
-<p align="center"><a href="https://open.spotify.com/user/xlhdf5spvmwchk3h0pq3yimwm">🎧 Listen along on Spotify</a></p>
