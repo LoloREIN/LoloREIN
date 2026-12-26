@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190 284" width="1190" height="284" font-family="Inter,Arial,sans-serif" text-anchor="middle">
+<rect width="1190" height="284" rx="22" fill="#F8F3E9"/>
+<g transform="translate(85 0)">
+<title>Explorer · 21 repos · level 3/5</title>
+<path fill="#30312C" d="M-27 91V159L0 144 27 159V91Z"/>
+<path fill="#D8D3C5" d="M-20 100V149L-16 147V100 M20 100V149L16 147V100"/>
+<circle cy="79" r="54" fill="#59652D"/>
+<circle cy="79" r="48" fill="none" stroke="#F8F3E9" opacity=".65"/>
+<path transform="translate(-26 53)" d="M3 40 21 9 31 26 37 16 51 40Z M15 20 21 25 26 19 M25 36 31 26" fill="none" stroke="#F8F3E9" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text y="187" fill="#30312C" font-size="20" font-weight="700">Explorer</text>
+<text y="218" fill="#59652D" font-size="26" font-weight="bold">21</text>
+<text y="239" fill="#30312C" font-size="15">repos</text>
+<rect x="-43" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-25" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-7" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="11" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+<rect x="29" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+</g>
+<g transform="translate(255 0)">
+<title>Builder · 3 commits · level 1/5</title>
+<path fill="#30312C" d="M-27 91V159L0 144 27 159V91Z"/>
+<path fill="#D8D3C5" d="M-20 100V149L-16 147V100 M20 100V149L16 147V100"/>
+<circle cy="79" r="54" fill="#59652D"/>
+<circle cy="79" r="48" fill="none" stroke="#F8F3E9" opacity=".65"/>
+<path transform="translate(-26 53)" d="M17 12 3 26 17 40 M35 12 49 26 35 40 M31 5 21 47" fill="none" stroke="#F8F3E9" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text y="187" fill="#30312C" font-size="20" font-weight="700">Builder</text>
+<text y="218" fill="#59652D" font-size="26" font-weight="bold">3</text>
+<text y="239" fill="#30312C" font-size="15">commits</text>
+<rect x="-43" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-25" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+<rect x="-7" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+<rect x="11" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+<rect x="29" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+</g>
+<g transform="translate(425 0)">
+<title>Stargazer · 7 stars · level 2/5</title>
+<path fill="#30312C" d="M-27 91V159L0 144 27 159V91Z"/>
+<path fill="#D8D3C5" d="M-20 100V149L-16 147V100 M20 100V149L16 147V100"/>
+<circle cy="79" r="54" fill="#59652D"/>
+<circle cy="79" r="48" fill="none" stroke="#F8F3E9" opacity=".65"/>
+<path transform="translate(-26 53)" d="M26 3 32 19 49 20 36 31 40 48 26 38 12 48 16 31 3 20 20 19Z" fill="none" stroke="#F8F3E9" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text y="187" fill="#30312C" font-size="20" font-weight="700">Stargazer</text>
+<text y="218" fill="#59652D" font-size="26" font-weight="bold">7</text>
+<text y="239" fill="#30312C" font-size="15">stars</text>
+<rect x="-43" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-25" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-7" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+<rect x="11" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+<rect x="29" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+</g>
+<g transform="translate(595 0)">
+<title>Collaborator · 1 PRs · level 1/5</title>
+<path fill="#30312C" d="M-27 91V159L0 144 27 159V91Z"/>
+<path fill="#D8D3C5" d="M-20 100V149L-16 147V100 M20 100V149L16 147V100"/>
+<circle cy="79" r="54" fill="#59652D"/>
+<circle cy="79" r="48" fill="none" stroke="#F8F3E9" opacity=".65"/>
+<path transform="translate(-26 53)" d="M11 16V36 M41 36V22Q41 11 30 11H22L29 4M22 11 29 18 M6 11a5 5 0 1 0 10 0a5 5 0 1 0-10 0 M6 41a5 5 0 1 0 10 0a5 5 0 1 0-10 0 M36 41a5 5 0 1 0 10 0a5 5 0 1 0-10 0" fill="none" stroke="#F8F3E9" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text y="187" fill="#30312C" font-size="20" font-weight="700">Collaborator</text>
+<text y="218" fill="#59652D" font-size="26" font-weight="bold">1</text>
+<text y="239" fill="#30312C" font-size="15">PRs</text>
+<rect x="-43" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-25" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+<rect x="-7" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+<rect x="11" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+<rect x="29" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+</g>
+<g transform="translate(765 0)">
+<title>Consistency · 82 best streak · days · level 5/5</title>
+<path fill="#30312C" d="M-27 91V159L0 144 27 159V91Z"/>
+<path fill="#D8D3C5" d="M-20 100V149L-16 147V100 M20 100V149L16 147V100"/>
+<circle cy="79" r="54" fill="#59652D"/>
+<circle cy="79" r="48" fill="none" stroke="#F8F3E9" opacity=".65"/>
+<path transform="translate(-26 53)" d="M25 48C3 48 4 25 16 17Q14 25 21 26Q31 18 24 3Q39 10 37 25L42 18C54 40 35 48 25 48Z M25 47Q14 42 27 30Q38 43 25 47" fill="none" stroke="#F8F3E9" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text y="187" fill="#30312C" font-size="20" font-weight="700">Consistency</text>
+<text y="218" fill="#59652D" font-size="26" font-weight="bold">82</text>
+<text y="239" fill="#30312C" font-size="15">best streak · days</text>
+<rect x="-43" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-25" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-7" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="11" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="29" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+</g>
+<g transform="translate(935 0)">
+<title>Polyglot · 12 languages · level 4/5</title>
+<path fill="#30312C" d="M-27 91V159L0 144 27 159V91Z"/>
+<path fill="#D8D3C5" d="M-20 100V149L-16 147V100 M20 100V149L16 147V100"/>
+<circle cy="79" r="54" fill="#59652D"/>
+<circle cy="79" r="48" fill="none" stroke="#F8F3E9" opacity=".65"/>
+<path transform="translate(-26 53)" d="M4 26a22 22 0 1 0 44 0a22 22 0 1 0-44 0 M4 26H48 M26 4C11 13 11 39 26 48C41 39 41 13 26 4Z M9 13Q26 20 43 13 M9 39Q26 32 43 39" fill="none" stroke="#F8F3E9" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text y="187" fill="#30312C" font-size="20" font-weight="700">Polyglot</text>
+<text y="218" fill="#59652D" font-size="26" font-weight="bold">12</text>
+<text y="239" fill="#30312C" font-size="15">languages</text>
+<rect x="-43" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-25" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-7" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="11" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="29" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+</g>
+<g transform="translate(1105 0)">
+<title>Pioneer · 5 years · level 4/5</title>
+<path fill="#30312C" d="M-27 91V159L0 144 27 159V91Z"/>
+<path fill="#D8D3C5" d="M-20 100V149L-16 147V100 M20 100V149L16 147V100"/>
+<circle cy="79" r="54" fill="#59652D"/>
+<circle cy="79" r="48" fill="none" stroke="#F8F3E9" opacity=".65"/>
+<path transform="translate(-26 53)" d="M4 26a22 22 0 1 0 44 0a22 22 0 1 0-44 0 M38 13 30 30 14 39 22 22Z M22 22 30 30" fill="none" stroke="#F8F3E9" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text y="187" fill="#30312C" font-size="20" font-weight="700">Pioneer</text>
+<text y="218" fill="#59652D" font-size="26" font-weight="bold">5</text>
+<text y="239" fill="#30312C" font-size="15">years</text>
+<rect x="-43" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-25" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-7" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="11" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="29" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+</g>
+</svg>
