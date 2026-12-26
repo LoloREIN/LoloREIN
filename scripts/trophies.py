@@ -13,12 +13,20 @@ query($cursor:String){
       nodes{stargazerCount languages(first:100){nodes{name}}}
     }
     contributionsCollection{
-      totalCommitContributions totalPullRequestContributions
       contributionCalendar{weeks{contributionDays{contributionCount}}}
     }
   }
 }
 """
+def public_count(endpoint, extra=""):
+    result = json.loads(subprocess.check_output([
+        "gh", "api", "-X", "GET", "search/"+endpoint,
+        "-f", "q=author:LoloREIN is:public"+extra, "-F", "per_page=1"
+    ]))
+    if result["incomplete_results"]:
+        raise RuntimeError("Incomplete GitHub search")
+    return result["total_count"]
+
 repos = []
 args = ['gh','api','graphql','-f','query='+query]
 while True:
@@ -45,9 +53,9 @@ if not repos:
 # Each threshold lights one of the five trail markers.
 awards = [
  ('Explorer',len(repos),'repos',[1,5,10,25,50],'M3 40 21 9 31 26 37 16 51 40Z M15 20 21 25 26 19 M25 36 31 26'),
- ('Builder',activity['totalCommitContributions'],'commits',[1,50,200,500,1000],'M17 12 3 26 17 40 M35 12 49 26 35 40 M31 5 21 47'),
+ ('Builder',public_count('commits'),'public commits',[1,50,200,500,1000],'M17 12 3 26 17 40 M35 12 49 26 35 40 M31 5 21 47'),
  ('Stargazer',sum(r['stargazerCount'] for r in repos),'stars',[1,5,20,50,100],'M26 3 32 19 49 20 36 31 40 48 26 38 12 48 16 31 3 20 20 19Z'),
- ('Collaborator',activity['totalPullRequestContributions'],'PRs',[1,10,30,75,150],'M11 16V36 M41 36V22Q41 11 30 11H22L29 4M22 11 29 18 M6 11a5 5 0 1 0 10 0a5 5 0 1 0-10 0 M6 41a5 5 0 1 0 10 0a5 5 0 1 0-10 0 M36 41a5 5 0 1 0 10 0a5 5 0 1 0-10 0'),
+ ('Collaborator',public_count('issues',' is:pr'),'public PRs',[1,10,30,75,150],'M11 16V36 M41 36V22Q41 11 30 11H22L29 4M22 11 29 18 M6 11a5 5 0 1 0 10 0a5 5 0 1 0-10 0 M6 41a5 5 0 1 0 10 0a5 5 0 1 0-10 0 M36 41a5 5 0 1 0 10 0a5 5 0 1 0-10 0'),
  ('Consistency',best,'best streak · days',[1,3,7,14,30],'M25 48C3 48 4 25 16 17Q14 25 21 26Q31 18 24 3Q39 10 37 25L42 18C54 40 35 48 25 48Z M25 47Q14 42 27 30Q38 43 25 47'),
  ('Polyglot',len(languages),'languages',[1,3,6,10,20],'M4 26a22 22 0 1 0 44 0a22 22 0 1 0-44 0 M4 26H48 M26 4C11 13 11 39 26 48C41 39 41 13 26 4Z M9 13Q26 20 43 13 M9 39Q26 32 43 39'),
  ('Pioneer',years,'years',[1,2,3,5,10],'M4 26a22 22 0 1 0 44 0a22 22 0 1 0-44 0 M38 13 30 30 14 39 22 22Z M22 22 30 30')
