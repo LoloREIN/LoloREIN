@@ -17,18 +17,18 @@
 <rect x="29" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
 </g>
 <g transform="translate(255 0)">
-<title>Builder · 3 commits · level 1/5</title>
+<title>Builder · 370 public commits · level 3/5</title>
 <path fill="#30312C" d="M-27 91V159L0 144 27 159V91Z"/>
 <path fill="#D8D3C5" d="M-20 100V149L-16 147V100 M20 100V149L16 147V100"/>
 <circle cy="79" r="54" fill="#59652D"/>
 <circle cy="79" r="48" fill="none" stroke="#F8F3E9" opacity=".65"/>
 <path transform="translate(-26 53)" d="M17 12 3 26 17 40 M35 12 49 26 35 40 M31 5 21 47" fill="none" stroke="#F8F3E9" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
 <text y="187" fill="#30312C" font-size="20" font-weight="700">Builder</text>
-<text y="218" fill="#59652D" font-size="26" font-weight="bold">3</text>
-<text y="239" fill="#30312C" font-size="15">commits</text>
+<text y="218" fill="#59652D" font-size="26" font-weight="bold">370</text>
+<text y="239" fill="#30312C" font-size="15">public commits</text>
 <rect x="-43" y="255" width="14" height="5" rx="2" fill="#59652D"/>
-<rect x="-25" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
-<rect x="-7" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+<rect x="-25" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-7" y="255" width="14" height="5" rx="2" fill="#59652D"/>
 <rect x="11" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
 <rect x="29" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
 </g>
@@ -49,18 +49,18 @@
 <rect x="29" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
 </g>
 <g transform="translate(595 0)">
-<title>Collaborator · 1 PRs · level 1/5</title>
+<title>Collaborator · 45 public PRs · level 3/5</title>
 <path fill="#30312C" d="M-27 91V159L0 144 27 159V91Z"/>
 <path fill="#D8D3C5" d="M-20 100V149L-16 147V100 M20 100V149L16 147V100"/>
 <circle cy="79" r="54" fill="#59652D"/>
 <circle cy="79" r="48" fill="none" stroke="#F8F3E9" opacity=".65"/>
 <path transform="translate(-26 53)" d="M11 16V36 M41 36V22Q41 11 30 11H22L29 4M22 11 29 18 M6 11a5 5 0 1 0 10 0a5 5 0 1 0-10 0 M6 41a5 5 0 1 0 10 0a5 5 0 1 0-10 0 M36 41a5 5 0 1 0 10 0a5 5 0 1 0-10 0" fill="none" stroke="#F8F3E9" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
 <text y="187" fill="#30312C" font-size="20" font-weight="700">Collaborator</text>
-<text y="218" fill="#59652D" font-size="26" font-weight="bold">1</text>
-<text y="239" fill="#30312C" font-size="15">PRs</text>
+<text y="218" fill="#59652D" font-size="26" font-weight="bold">45</text>
+<text y="239" fill="#30312C" font-size="15">public PRs</text>
 <rect x="-43" y="255" width="14" height="5" rx="2" fill="#59652D"/>
-<rect x="-25" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
-<rect x="-7" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
+<rect x="-25" y="255" width="14" height="5" rx="2" fill="#59652D"/>
+<rect x="-7" y="255" width="14" height="5" rx="2" fill="#59652D"/>
 <rect x="11" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
 <rect x="29" y="255" width="14" height="5" rx="2" fill="#D8D3C5"/>
 </g>
